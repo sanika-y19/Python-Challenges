@@ -19,6 +19,15 @@ Challenge 2: Vowels and Consonant Counter
 - Ignores spaces, numbers, and special characters.
 - Concepts: Strings, for loops, if-else, isalpha(), and variables.
 
+Challenge 3: Largest Number in a List
+
+- Accepts numbers from the user.
+- Stores the numbers in a list.
+- Finds the largest number using a for loop and if condition.
+- Display the largest number.
+- Does not use Python's built-in max() function.
+- Concepts: List, loops, if-else conditions, variables, and comparison operators
+  
 Technologies Used
 
 - Python
