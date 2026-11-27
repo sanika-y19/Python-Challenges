@@ -27,6 +27,15 @@ Challenge 3: Largest Number in a List
 - Display the largest number.
 - Does not use Python's built-in max() function.
 - Concepts: List, loops, if-else conditions, variables, and comparison operators
+
+Challenge 4: Student Attendance Tracker
+- Accepts the number of students in the class.
+- Takes each student's name and attendance status.
+- Stores student attendance using a dictionary.
+- Counts present and absent students.
+- Calculates the attendance percentage.
+- Display the names of absent students.
+- concepts: Dictionaries, loops, if-else conditions, variables, counters, and mathematical operations.
   
 Technologies Used
 
