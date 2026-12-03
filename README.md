@@ -35,7 +35,15 @@ Challenge 4: Student Attendance Tracker
 - Counts present and absent students.
 - Calculates the attendance percentage.
 - Display the names of absent students.
-- concepts: Dictionaries, loops, if-else conditions, variables, counters, and mathematical operations.
+- Concepts: Dictionaries, loops, if-else conditions, variables, counters, and mathematical operations.
+
+Challenge 5: palindrome Checker
+- Accepts a word from the user.
+- Converts the word into lowercase.
+- Reverses the word using string slicing.
+- Compares the original word with its reversed version.
+- Displays whether the word is a palindrome or not.
+- Concepts: Strings, string slicing, conditional statement, variables, and comparison operators.
   
 Technologies Used
 
