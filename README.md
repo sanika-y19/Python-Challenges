@@ -44,6 +44,13 @@ Challenge 5: palindrome Checker
 - Compares the original word with its reversed version.
 - Displays whether the word is a palindrome or not.
 - Concepts: Strings, string slicing, conditional statement, variables, and comparison operators.
+
+Challenge 6: Frequency word counter
+- Accepts a sentence or paragraph from the user.
+- Counts the total number of words.
+- Uses string methods to separate words.
+- Displays the total word count.
+- Concepts: Strings, string methods, split(), variables, and len() function.
   
 Technologies Used
 
