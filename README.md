@@ -1,7 +1,7 @@
-<<<<<<< HEAD
+
 # Python-Practice
 My Python learning programs
-=======
+
 Python Challenges 🐍
 
 Welcome to my Python coding practice repository!
